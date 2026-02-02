@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.example.counterapp-merged_res-42:/drawable_ic_add.xml.flat",
+        "source": "com.example.counterapp-main-44:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/layout_activity_settings.xml.flat",
+        "source": "com.example.counterapp-main-44:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.counterapp-main-44:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/menu_main_menu.xml.flat",
+        "source": "com.example.counterapp-main-44:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.counterapp-main-44:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/xml_backup_rules.xml.flat",
+        "source": "com.example.counterapp-main-44:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.counterapp-main-44:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/drawable_ic_remove.xml.flat",
+        "source": "com.example.counterapp-main-44:/drawable/ic_remove.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/layout_activity_main.xml.flat",
+        "source": "com.example.counterapp-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/drawable_ic_settings.xml.flat",
+        "source": "com.example.counterapp-main-44:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.example.counterapp-merged_res-42:/xml_preferences.xml.flat",
+        "source": "com.example.counterapp-main-44:/xml/preferences.xml"
+    }
+]

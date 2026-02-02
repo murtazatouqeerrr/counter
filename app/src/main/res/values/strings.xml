@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Counter App</string>
+    <string name="add_1">Add 1</string>
+    <string name="remove_1">Remove 1</string>
+    <string name="settings">Settings</string>
+    <string name="reset_counter">Reset Counter</string>
+    <string name="auto_reset">Auto Reset Monthly</string>
+    <string name="auto_reset_summary">Automatically reset counter on the 1st of each month</string>
+    <string name="counter_reset">Counter has been reset to 0</string>
+    <string name="auto_reset_enabled">Auto reset enabled</string>
+    <string name="auto_reset_disabled">Auto reset disabled</string>
+    <string name="counter_updated">Counter: %d</string>
+</resources>
